@@ -16,12 +16,12 @@ The main version of Bubbles Dive Planner uses the following technology stack
 
 and has the following dependencies
 
-Frontend
+## Frontend
 
 - Avalonia
 - ReactiveUI
 
-Backend
+## Backend
 
 - Moq
 - XUnit
