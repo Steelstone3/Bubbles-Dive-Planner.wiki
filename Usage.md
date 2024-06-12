@@ -40,6 +40,14 @@ A "Dive Step" is a concept for planning the dive profile
 - Depth
 - Time
 
-Enter the desired depth and the time to spend at that given depth. Ensure that when planning a dive intended to be executed to do so within the bounds of **YOUR** current **TRAINING** and **QUALIFICATIONS**.
+Enter the desired depth and the time to spend at that given depth. Ensure that when planning a dive intended to be executed to do so within the bounds of **BOTH YOUR AND YOUR BUDDIES** current minimum **TRAINING** and **QUALIFICATIONS**.
 
-## 
+## Cylinder Management
+
+### Setup
+
+### Gas Mixture
+
+### Adding a Cylinder
+
+### Gas Usage
