@@ -1,1 +1,1 @@
-Welcome to the Bubbles-Dive-Planner wiki!
+Welcome to Bubbles Dive Planner Wiki. This wiki guide aims to explain what the project is about, usage and so on.
