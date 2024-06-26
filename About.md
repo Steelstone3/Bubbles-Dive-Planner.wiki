@@ -1,4 +1,4 @@
-# Bubbles Dive Planner
+# Summary
 
 The idea behind Bubbles Dive Planner is to aim for scuba divers to be able to perform the safe planning of scuba diving activities.
 
