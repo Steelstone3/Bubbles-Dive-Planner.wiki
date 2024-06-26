@@ -48,7 +48,7 @@ Ensure that when planning a dive intended to be executed to do so within the bou
 
 ## Cylinder Management
 
-### Setup
+### Cylinder Setup
 
 ### Gas Mixture
 
