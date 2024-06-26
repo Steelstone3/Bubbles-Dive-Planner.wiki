@@ -16,7 +16,7 @@ An old stable version missing some key load/ save features.
 
 A MVP version written in Iced waiting on Lib-Cosmic to mature to create a better looking version in the future.
 
-# Planning a Dive
+# Dive Planning
 
 ## Dive Model Selection
 
