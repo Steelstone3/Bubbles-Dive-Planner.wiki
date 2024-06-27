@@ -71,9 +71,12 @@ Once the cylinder is setup click the "Add Cylinder" button. This will add a cyli
 
 For a cylinder that is already set up, "Gas Usage" allows for gas planning. Gas Usage displays the following information:
 
-- Cylinder Volume (l)
+- Original Pressurised Cylinder Volume (l)
+- Current Pressurised Cylinder Volume (l)
 - Gas Remaining (l)
+- Gas Used (l) (for a dive stage)
 
+This information is displayed in read-only format when a "Dive Stage" has been calculated and updates on each subsequently calculated "Dive Stage"
 
 ## Calculate Dive Profile
 
