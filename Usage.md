@@ -37,10 +37,10 @@ USN Revision 6 is a 9 compartment model and one of the most well researched dive
 
 A "Dive Step" is a concept for planning the dive profile
 
-- Depth
-- Time
+- Depth (metres)
+- Time (minute)
 
-Enter the desired depth and the time to spend at that given depth. 
+Enter the desired depth (metres) and the time (minute) to spend at that given depth. 
 
 ### Disclaimer
 
@@ -50,8 +50,56 @@ Ensure that when planning a dive intended to be executed to do so within the bou
 
 ### Cylinder Setup
 
-### Gas Mixture
+Cylinder (tank) setup allows for the creation of cylinders (tank).
+
+- Name
+- Volume (litres)
+- Pressure (BAR)
+- Surface Air Consumption Rate (litres/minute)
+- Gas Mixture
+  - Oxygen (%)
+  - Helium (%)
+  - Nitrogen (%)
+
+Enter the name, volume (litres), pressure (BAR), surface air consumption (litres/minutes) and gas mixture (%).
 
 ### Adding a Cylinder
 
+Once the cylinder is setup click the "Add Cylinder" button. This will add a cylinder to a select-able list. Click on a cylinder entered to select it.
+
 ### Gas Usage
+
+For a cylinder that is already set up, "Gas Usage" allows for gas planning. Gas Usage displays the following information:
+
+- Cylinder Volume (l)
+- Gas Remaining (l)
+
+
+## Calculate Dive Profile
+
+Once a "Dive Plan" is setup click the button "Calculate Dive Profile". 
+
+This will then calculate a "Dive Stage" and display both the parameters used as well as the "Dive Profile" result showing the nitrogen and helium loading.
+
+## Result
+
+Results appear as a list of steps in the middle of the "Dive Planner". The results are immutable and show the following information.
+
+- Parameters used for the dive stage
+- Calculated dive profile result
+
+The parameters displayed are the following:
+
+- Depth (metre)
+- Time (minute)
+- Cylinder Name
+- Gas Mixture (%)
+- Remaining Gas (litre)
+- Used Gas (litre) (for the dive stage)
+
+The dive profile result displays the nitrogen and helium loading of the diver in table format.
+
+- Total Tissue Pressure (TP)
+- Tolerated Ambient Pressure (TAP)
+- Maximum Surface Pressure (MSP)
+- Compartment Load Percentage (%) (CLP)
