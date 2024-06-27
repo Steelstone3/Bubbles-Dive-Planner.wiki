@@ -63,7 +63,7 @@ Cylinder (tank) setup allows for the creation of cylinders (tank).
 
 Enter the name, volume (litres), pressure (BAR), surface air consumption (litres/minutes) and gas mixture (%).
 
-### Adding a Cylinder
+### Adding Cylinders
 
 Once the cylinder is setup click the "Add Cylinder" button. This will add a cylinder to a select-able list. Click on a cylinder entered to select it.
 
@@ -76,7 +76,7 @@ For a cylinder that is already set up, "Gas Usage" allows for gas planning. Gas 
 - Gas Remaining (l)
 - Gas Used (l) (for a dive stage)
 
-This information is displayed in read-only format when a "Dive Stage" has been calculated and updates on each subsequently calculated "Dive Stage"
+This information is displayed in read-only format when a "Dive Stage" has been calculated and updates on each subsequently calculated "Dive Stage".
 
 ## Calculate Dive Profile
 
